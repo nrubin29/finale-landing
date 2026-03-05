@@ -1,88 +1,184 @@
+<!DOCTYPE html>
 <html lang="en">
     <head>
+        <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="twitter:card" content="app"/>
         <meta name="twitter:site" content="@nrubin29"/>
-        <meta name="twitter:description" content="Finale for Last.fm is a fully-featured Last.fm client with support for easily scrobbling the music around you.">
-        <meta name="twitter:app:name:iphone" content="Finale for Last.fm">
-        <meta name="twitter:app:id:iphone" content="1518365620">
-        <meta name="twitter:app:name:ipad" content="Finale for Last.fm">
-        <meta name="twitter:app:id:ipad" content="1518365620">
-        <meta name="twitter:app:name:googleplay" content="Finale for Last.fm">
-        <meta name="twitter:app:id:googleplay" content="com.nrubintech.finale">
+        <meta name="twitter:description" content="Finale for Last.fm is a fully-featured Last.fm client with support for easily scrobbling the music around you."/>
+        <meta name="twitter:app:name:iphone" content="Finale for Last.fm"/>
+        <meta name="twitter:app:id:iphone" content="1518365620"/>
+        <meta name="twitter:app:name:ipad" content="Finale for Last.fm"/>
+        <meta name="twitter:app:id:ipad" content="1518365620"/>
+        <meta name="twitter:app:name:googleplay" content="Finale for Last.fm"/>
+        <meta name="twitter:app:id:googleplay" content="com.nrubintech.finale"/>
         <title>Finale for Last.fm</title>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap">
         <link rel="stylesheet" href="style.css">
         <link rel="shortcut icon" type="image/png" href="https://raw.githubusercontent.com/nrubin29/finale/refs/heads/master/web/favicon.png"/>
         <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/nrubin29/finale/refs/heads/master/web/favicon.png"/>
     </head>
     <body>
-        <div class="profile">
-            <div class="icon"></div>
-            <div class="text">
-                <h1>Finale for Last.fm</h1>
-                <h4>A fully-featured Last.fm client<br>with support for easily scrobbling<br>the music around you!</h4>
+        <nav class="nav">
+            <div class="nav__brand">
+                <span class="nav__icon" aria-hidden="true"></span>
+                <span class="nav__name">Finale</span>
             </div>
-        </div>
-        <div class="download">
-            <a href="https://apps.apple.com/us/app/finale-for-last-fm/id1518365620">
-                <img src="images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg" height="60px" />
-            </a>
-            <a href="https://play.google.com/store/apps/details?id=com.nrubintech.finale">
-                <img src="images/google-play-badge.png" height="60px" />
-            </a>
-            <a href="https://web.finale.app/">
-                <img src="images/web.svg" height="60px" />
-            </a>
-            <a href="https://apps.apple.com/us/app/finale-for-last-fm/id1518365620">
-                <img src="images/Download_on_the_Mac_App_Store_Badge_US-UK_RGB_blk_092917.svg" height="60px" />
-            </a>
-        </div>
-        <div class="screenshots">
-            <div>
-                <img src="https://raw.githubusercontent.com/nrubin29/finale/refs/heads/master/screenshots/iPhone%2016%20Pro/1_profile.png"/>
-                <p>View your profile, including recent scrobbles and top artists / albums / tracks.</p>
+            <a class="nav__cta" href="#download">Download</a>
+        </nav>
+
+        <header class="hero" id="hero">
+            <div class="hero__content">
+                <p class="hero__eyebrow">Finale for Last.fm</p>
+                <h1 class="hero__title">Finale</h1>
+                <h2 class="hero__subtitle">Your complete Last.fm companion</h2>
+                <p class="hero__description">A fully-featured Last.fm client with support for easily scrobbling the music around you.</p>
+                <div class="hero__actions">
+                    <a class="button button--primary" href="https://apps.apple.com/us/app/finale-for-last-fm/id1518365620">App Store</a>
+                    <a class="button button--secondary" href="https://play.google.com/store/apps/details?id=com.nrubintech.finale">Google Play</a>
+                </div>
             </div>
-            <div>
-                <img src="https://raw.githubusercontent.com/nrubin29/finale/refs/heads/master/screenshots/iPhone%2016%20Pro/10_widgets.png"/>
-                <p>View your stats and top albums, artists, and tracks from your home screen with widgets (iOS and iPadOS only).</p>
+            <div class="hero__media">
+                <div class="hero__frame">
+                    <img src="https://raw.githubusercontent.com/nrubin29/finale/refs/heads/master/screenshots/iPhone%2016%20Pro/1_profile.png" alt="Finale profile view on iPhone"/>
+                </div>
             </div>
-            <div>
-                <img src="https://raw.githubusercontent.com/nrubin29/finale/refs/heads/master/screenshots/iPhone%2016%20Pro/2_scrobble.png"/>
-                <p>Scrobble music with custom timestamps. You can also use Shazam-like scrobbling to scrobble the music around you!</p>
+        </header>
+
+        <main>
+            <section class="features" id="features">
+                <div class="section__intro">
+                    <p class="section__eyebrow">Feature highlights</p>
+                    <h2 class="section__title">Built for serious listeners</h2>
+                    <p class="section__subtitle">Explore the tools that make scrobbling, charting, and discovery effortless.</p>
+                </div>
+                <div class="features__grid">
+                    <article class="feature-card">
+                        <div class="feature-card__icon" aria-hidden="true">🎧</div>
+                        <h3 class="feature-card__title">Smart Scrobbling</h3>
+                        <p class="feature-card__description">Capture every track with timestamp control and Shazam-like recognition.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-card__icon" aria-hidden="true">🧩</div>
+                        <h3 class="feature-card__title">Beautiful Collages</h3>
+                        <p class="feature-card__description">Generate striking artist and album collages for any time period.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-card__icon" aria-hidden="true">📊</div>
+                        <h3 class="feature-card__title">Weekly Charts</h3>
+                        <p class="feature-card__description">Track your listening habits with bold weekly chart visualizations.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-card__icon" aria-hidden="true">🛠️</div>
+                        <h3 class="feature-card__title">Scrobble Manager</h3>
+                        <p class="feature-card__description">Clean up your history with easy editing and bulk scrobble tools.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="screenshots" id="screenshots">
+                <div class="section__intro">
+                    <p class="section__eyebrow">Screenshots</p>
+                    <h2 class="section__title">Inside the experience</h2>
+                    <p class="section__subtitle">Swipe through every screen and see the full Finale workflow.</p>
+                </div>
+                <div class="screenshots__rail">
+                    <figure class="screenshot-card">
+                        <div class="screenshot-card__frame">
+                            <img src="https://raw.githubusercontent.com/nrubin29/finale/refs/heads/master/screenshots/iPhone%2016%20Pro/1_profile.png" alt="Profile overview screen"/>
+                        </div>
+                        <figcaption class="screenshot-card__caption">View your profile, including recent scrobbles and top artists / albums / tracks.</figcaption>
+                    </figure>
+                    <figure class="screenshot-card">
+                        <div class="screenshot-card__frame">
+                            <img src="https://raw.githubusercontent.com/nrubin29/finale/refs/heads/master/screenshots/iPhone%2016%20Pro/10_widgets.png" alt="Widgets and stats screen"/>
+                        </div>
+                        <figcaption class="screenshot-card__caption">View your stats and top albums, artists, and tracks from your home screen with widgets (iOS and iPadOS only).</figcaption>
+                    </figure>
+                    <figure class="screenshot-card">
+                        <div class="screenshot-card__frame">
+                            <img src="https://raw.githubusercontent.com/nrubin29/finale/refs/heads/master/screenshots/iPhone%2016%20Pro/2_scrobble.png" alt="Scrobble recognition screen"/>
+                        </div>
+                        <figcaption class="screenshot-card__caption">Scrobble music with custom timestamps. You can also use Shazam-like scrobbling to scrobble the music around you!</figcaption>
+                    </figure>
+                    <figure class="screenshot-card">
+                        <div class="screenshot-card__frame">
+                            <img src="https://raw.githubusercontent.com/nrubin29/finale/refs/heads/master/screenshots/iPhone%2016%20Pro/3_weekly_chart.png" alt="Weekly charts visualization"/>
+                        </div>
+                        <figcaption class="screenshot-card__caption">View your weekly charts with a bar chart visualization.</figcaption>
+                    </figure>
+                    <figure class="screenshot-card">
+                        <div class="screenshot-card__frame">
+                            <img src="https://raw.githubusercontent.com/nrubin29/finale/refs/heads/master/screenshots/iPhone%2016%20Pro/4_collage.png" alt="Collage generator screen"/>
+                        </div>
+                        <figcaption class="screenshot-card__caption">Generate beautiful collages for your top artists and albums over various time periods.</figcaption>
+                    </figure>
+                    <figure class="screenshot-card">
+                        <div class="screenshot-card__frame">
+                            <img src="https://raw.githubusercontent.com/nrubin29/finale/refs/heads/master/screenshots/iPhone%2016%20Pro/5_scrobble_manager.png" alt="Scrobble manager tools"/>
+                        </div>
+                        <figcaption class="screenshot-card__caption">Edit and delete scrobbles in bulk or one at a time.</figcaption>
+                    </figure>
+                    <figure class="screenshot-card">
+                        <div class="screenshot-card__frame">
+                            <img src="https://raw.githubusercontent.com/nrubin29/finale/refs/heads/master/screenshots/iPhone%2016%20Pro/6_track.png" alt="Track detail screen"/>
+                        </div>
+                        <figcaption class="screenshot-card__caption">View details about tracks. You can also like tracks.</figcaption>
+                    </figure>
+                    <figure class="screenshot-card">
+                        <div class="screenshot-card__frame">
+                            <img src="https://raw.githubusercontent.com/nrubin29/finale/refs/heads/master/screenshots/iPhone%2016%20Pro/7_artist.png" alt="Artist detail screen"/>
+                        </div>
+                        <figcaption class="screenshot-card__caption">View details about artists. You can view an artist's top albums and tracks.</figcaption>
+                    </figure>
+                    <figure class="screenshot-card">
+                        <div class="screenshot-card__frame">
+                            <img src="https://raw.githubusercontent.com/nrubin29/finale/refs/heads/master/screenshots/iPhone%2016%20Pro/8_album.png" alt="Album detail screen"/>
+                        </div>
+                        <figcaption class="screenshot-card__caption">View details about albums. You can view all tracks on the album.</figcaption>
+                    </figure>
+                    <figure class="screenshot-card">
+                        <div class="screenshot-card__frame">
+                            <img src="https://raw.githubusercontent.com/nrubin29/finale/refs/heads/master/screenshots/iPhone%2016%20Pro/9_album_scrobble.png" alt="Batch album scrobble screen"/>
+                        </div>
+                        <figcaption class="screenshot-card__caption">Batch scrobble all tracks in the album at a custom timestamp.</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section class="download" id="download">
+                <div class="section__intro">
+                    <p class="section__eyebrow">Download</p>
+                    <h2 class="section__title">Available everywhere</h2>
+                    <p class="section__subtitle">Pick your platform and keep your listening history in sync.</p>
+                </div>
+                <div class="download__badges">
+                    <a href="https://apps.apple.com/us/app/finale-for-last-fm/id1518365620">
+                        <img src="images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg" height="60" alt="Download on the App Store"/>
+                    </a>
+                    <a href="https://play.google.com/store/apps/details?id=com.nrubintech.finale">
+                        <img src="images/google-play-badge.png" height="60" alt="Get it on Google Play"/>
+                    </a>
+                    <a href="https://web.finale.app/">
+                        <img src="images/web.svg" height="60" alt="Open Finale on the web"/>
+                    </a>
+                    <a href="https://apps.apple.com/us/app/finale-for-last-fm/id1518365620">
+                        <img src="images/Download_on_the_Mac_App_Store_Badge_US-UK_RGB_blk_092917.svg" height="60" alt="Download on the Mac App Store"/>
+                    </a>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="footer__brand">
+                <span class="footer__name">Finale</span>
+                <span class="footer__tagline">Your complete Last.fm companion.</span>
             </div>
-            <div>
-                <img src="https://raw.githubusercontent.com/nrubin29/finale/refs/heads/master/screenshots/iPhone%2016%20Pro/3_weekly_chart.png"/>
-                <p>View your weekly charts with a bar chart visualization.</p>
+            <div class="footer__links">
+                <a href="mailto:contact@finale.app">Email Us</a>
+                <a href="privacy">Privacy Policy</a>
             </div>
-            <div>
-                <img src="https://raw.githubusercontent.com/nrubin29/finale/refs/heads/master/screenshots/iPhone%2016%20Pro/4_collage.png"/>
-                <p>Generate beautiful collages for your top artists and albums over various time periods.</p>
-            </div>
-            <div>
-                <img src="https://raw.githubusercontent.com/nrubin29/finale/refs/heads/master/screenshots/iPhone%2016%20Pro/5_scrobble_manager.png"/>
-                <p>Edit and delete scrobbles in bulk or one at a time.</p>
-            </div>
-            <div>
-                <img src="https://raw.githubusercontent.com/nrubin29/finale/refs/heads/master/screenshots/iPhone%2016%20Pro/6_track.png"/>
-                <p>View details about tracks. You can also like tracks.</p>
-            </div>
-            <div>
-                <img src="https://raw.githubusercontent.com/nrubin29/finale/refs/heads/master/screenshots/iPhone%2016%20Pro/7_artist.png"/>
-                <p>View details about artists. You can view an artist's top albums and tracks.</p>
-            </div>
-            <div>
-                <img src="https://raw.githubusercontent.com/nrubin29/finale/refs/heads/master/screenshots/iPhone%2016%20Pro/8_album.png"/>
-                <p>View details about albums. You can view all tracks on the album.</p>
-            </div>
-            <div>
-                <img src="https://raw.githubusercontent.com/nrubin29/finale/refs/heads/master/screenshots/iPhone%2016%20Pro/9_album_scrobble.png"/>
-                <p>Batch scrobble all tracks in the album at a custom timestamp.</p>
-            </div>
-        </div>
-        <div class="bottom-links">
-            <a href="mailto:contact@finale.app">Email Us</a>
-            <a href="privacy">Privacy Policy</a>
-        </div>
+            <p class="footer__copyright">© 2025 Finale</p>
+        </footer>
     </body>
 </html>

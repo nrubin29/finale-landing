@@ -1,42 +1,83 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
     <head>
+        <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Finale for Last.fm Privacy Policy</title>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap">
         <link rel="stylesheet" href="../style.css">
         <link rel="shortcut icon" href="../images/favicon.ico" type="image/x-icon">
         <link rel="icon" href="../images/favicon.ico" type="image/x-icon">
         <style>
-            @media screen and (min-width: 800px) {
-                div {
-                    width: 33vw;
-                }
+            .privacy {
+                max-width: 680px;
+                margin: 0 auto;
+                padding: calc(76px + 4rem) 1.5rem 4rem;
             }
 
-            h1, h2 {
-                text-align: center;
+            .privacy h1 {
+                font-size: 2.25rem;
+                font-weight: 600;
+                margin-bottom: 2rem;
             }
 
-            .profile {
-                justify-content: center;
+            .privacy p {
+                color: var(--text-secondary);
+                font-size: 1.05rem;
+                line-height: 1.8;
+            }
+
+            .privacy a {
+                color: var(--secondary);
+                text-decoration: underline;
+                text-decoration-color: rgba(232, 168, 56, 0.3);
+                text-underline-offset: 3px;
+                transition: text-decoration-color 0.2s ease;
+            }
+
+            .privacy a:hover {
+                text-decoration-color: var(--secondary);
+            }
+
+            .privacy-footer {
+                max-width: 680px;
+                margin: 0 auto;
+                padding: 2rem 1.5rem 3rem;
+                border-top: 1px solid var(--border);
+            }
+
+            .privacy-footer a {
+                color: var(--text-secondary);
+                font-weight: 500;
+                transition: color 0.2s ease;
+            }
+
+            .privacy-footer a:hover {
+                color: var(--text-primary);
             }
         </style>
     </head>
     <body>
-        <div>
-            <div class="profile">
-                <div class="icon"></div>
-            </div>
-            <h1>Finale for Last.fm</h1>
-            <h2>Privacy Policy</h2>
-            <br>
-            <p>The app uses Last.fm to log in and get data; their privacy policy is available <a
-                    href="https://privacy.cbs">here</a>. The app also optionally uses your microphone to record audio to send to
-                ACRCloud for music recognition. Their privacy policy is available <a href="https://www.acrcloud.com/privacy/index.html">here</a>.
-                The app also allows you to log in with Spotify to search their database. Spotify's privacy policy is available
-                <a href="https://www.spotify.com/us/legal/privacy-policy/index.html">here</a>. The app does not communicate with
-                Spotify unless you log in. These features are completely optional. Other than that, the app doesn't access or
-                store your personal data.</p>
-        </div>
+        <nav class="nav">
+            <a class="nav__brand" href="../">
+                <span class="nav__icon" aria-hidden="true"></span>
+                Finale
+            </a>
+        </nav>
+        <main>
+            <section class="privacy">
+                <h1>Privacy Policy</h1>
+                <p>The app uses Last.fm to log in and get data; their privacy policy is available <a
+                        href="https://privacy.cbs">here</a>. The app also optionally uses your microphone to record audio to send to
+                    ACRCloud for music recognition. Their privacy policy is available <a href="https://www.acrcloud.com/privacy/index.html">here</a>.
+                    The app also allows you to log in with Spotify to search their database. Spotify's privacy policy is available
+                    <a href="https://www.spotify.com/us/legal/privacy-policy/index.html">here</a>. The app does not communicate with
+                    Spotify unless you log in. These features are completely optional. Other than that, the app doesn't access or
+                    store your personal data.</p>
+            </section>
+        </main>
+        <footer class="privacy-footer">
+            <a href="../">Back to Finale</a>
+        </footer>
     </body>
 </html>
